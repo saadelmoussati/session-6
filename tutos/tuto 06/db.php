@@ -1,10 +1,9 @@
 <?php
-// Module centralisé de connexion MySQL via PDO
 
 $host = '127.0.0.1';
 $dbname = 'blog_n1';
 $username = 'root';
-$password = 'admin'; // استبدله بكلمة مرور root المحلية
+$password = 'admin'; 
 
 try {
     $pdo = new PDO(
